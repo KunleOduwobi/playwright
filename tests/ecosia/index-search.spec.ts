@@ -9,11 +9,11 @@ test.describe('Ecosia Search', () => {
         await indexPage.getStarted();
     });
 
-    test('should have search field visible', async () => {
+    test('should have search field visible @smoke @search', async () => {
         await indexPage.searchFieldVisible();
     });
 
-    test('should search for berlin and show results', async () => {
+    test('should search for berlin and show results @smoke @search', async () => {
         await indexPage.searchFromIndexPage('berlin');
         await expect(indexPage.page.locator('[data-test-id="mainline-result-web"]').first().locator('[data-test-id="result-title"]')).toBeVisible();
         // .locator('data-test-id="result-title"')

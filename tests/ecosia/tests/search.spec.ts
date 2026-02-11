@@ -1,6 +1,7 @@
 import { test, expect } from '@playwright/test';
 
 test('test', async ({ page }) => {
+  tag: '@old'
   await page.goto('https://www.ecosia.org/');
   // await page.getByRole('button', { name: 'Accept all' }).click();
   await page.locator('[data-test-id="omnibox-search-form-input"]').click();
